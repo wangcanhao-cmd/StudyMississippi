@@ -1477,3 +1477,28 @@ button{font:inherit}
   object-fit:contain;
   object-position:center;
 }
+
+
+/* Contact page — additional official connection channels */
+.contact-more-card{
+  max-width:760px;
+  margin:24px auto 0;
+}
+.contact-social-list{
+  margin:0;
+  padding-left:1.25rem;
+  display:grid;
+  gap:12px;
+}
+.contact-social-list li{
+  color:var(--muted);
+  line-height:1.6;
+}
+.contact-social-list strong{
+  color:var(--navy);
+}
+.contact-social-list a{
+  color:var(--red);
+  font-weight:750;
+  overflow-wrap:anywhere;
+}
