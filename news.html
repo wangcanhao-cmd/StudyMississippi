@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="News, state meetings, and events - Study Mississippi"><title>News | Study Mississippi</title><link rel="stylesheet" href="styles.css?v=20261204-lunch-exchange"></head><body><a class="skip-link" href="#main">Skip to content</a>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="News, state meetings, and events - Study Mississippi"><title>News | Study Mississippi</title><link rel="stylesheet" href="styles.css?v=20261204-flyer"></head><body><a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="utility-bar"><div class="container utility-inner"><span>MAIE / Study Mississippi</span></div></div>
   <div class="container nav-wrap">
@@ -17,16 +17,25 @@
 
 
 <section class="page-section" id="news-events"><div class="container">
-<div class="section-heading"><span class="section-kicker">Monthly Gathering</span><h2>News &amp; Events</h2></div>
+<div class="section-heading"><h2>News &amp; Events</h2></div>
 <article class="news-feature-card lunch-exchange-card">
-  <div class="news-feature-copy">
-    <h3>The Global Lunch Exchange</h3>
-    <p class="news-feature-subtitle">An MAIE / Study Mississippi Monthly Gathering</p>
-    <p>Good Conversations. Global Perspectives. Mississippi Connections.</p>
-    <p><strong>Second Friday of the month at noon.</strong></p>
-    <a class="button button-dark" href="https://www.linkedin.com/company/maie-studymississippi" target="_blank" rel="noreferrer">View current lunch updates on LinkedIn ↗</a>
+  <a class="lunch-flyer-link" href="https://www.linkedin.com/company/maie-studymississippi" target="_blank" rel="noreferrer" aria-label="View current Study Mississippi updates on LinkedIn">
+    <img id="lunch-exchange-flyer" class="lunch-exchange-flyer" width="350" height="453" alt="The Global Lunch Exchange — an MAIE / Study Mississippi monthly International Educator lunch flyer">
+  </a>
+  <div class="news-feature-actions">
+    <a class="button button-dark" href="https://www.linkedin.com/company/maie-studymississippi" target="_blank" rel="noreferrer">View current updates on LinkedIn ↗</a>
   </div>
 </article>
+<script>
+(function(){
+  var img=document.getElementById('lunch-exchange-flyer');
+  if(!img)return;
+  fetch('assets/news/global-lunch-exchange.b64?v=20261204')
+    .then(function(r){if(!r.ok)throw new Error('Flyer unavailable');return r.text();})
+    .then(function(data){img.src='data:image/webp;base64,'+data.trim();})
+    .catch(function(){img.closest('.lunch-flyer-link').style.display='none';});
+})();
+</script>
 </div></section></main><footer class="site-footer"><div class="container footer-grid">
     <div class="footer-brand"><img src="assets/user-horizontal-logo.jpg" alt="Study Mississippi"><p>Study Mississippi is being rebuilt as the public-facing gateway for MAIE / StudyMississippi.</p></div>
     <div class="footer-group">
