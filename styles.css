@@ -1459,27 +1459,21 @@ button{font:inherit}
 }
 
 
-/* Official Study in the States branding from DHS-hosted media */
+/* Study in the States logo supplied directly from the official site */
 .sits-official-logo-wrap{
-  position:relative;
-  overflow:hidden;
   background:#fff;
   border:1px solid var(--line);
   border-radius:14px;
+  padding:8px 12px;
+  overflow:hidden;
 }
 .sits-official-logo{
-  position:absolute;
-  width:520px !important;
-  height:auto !important;
-  max-width:none !important;
-  max-height:none !important;
-  right:-8px;
-  top:-132px;
-}
-@media(max-width:700px){
-  .sits-official-logo{
-    width:520px !important;
-    right:-8px;
-    top:-132px;
-  }
+  display:block;
+  position:static;
+  width:100% !important;
+  height:100% !important;
+  max-width:100% !important;
+  max-height:100% !important;
+  object-fit:contain;
+  object-position:center;
 }
