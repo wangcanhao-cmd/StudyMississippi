@@ -1344,7 +1344,7 @@ button{font:inherit}
   flex-direction:column;
   justify-content:center;
   align-items:flex-start;
-  padding:50px clamp(28px,5vw,72px);
+  padding:38px 42px;
   color:#fff;
 }
 #why-study-ms.study-static-card .external-badge{
@@ -1396,7 +1396,7 @@ button{font:inherit}
 @media(max-width:900px){
   #why-study-ms .study-why-points{grid-template-columns:1fr;gap:12px;margin-top:24px}
   #why-study-ms.study-static-card{min-height:0;background-position:62% center !important}
-  #why-study-ms.study-static-card .discover-feature-content{padding:34px 26px}
+  #why-study-ms.study-static-card .discover-feature-content{padding:28px 24px}
   #why-study-ms.study-static-card .discover-feature-shade{
     background:linear-gradient(90deg,rgba(3,21,39,.50),rgba(3,21,39,.20));
   }
