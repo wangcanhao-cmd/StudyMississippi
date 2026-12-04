@@ -1319,3 +1319,84 @@ button{font:inherit}
     min-width:267px;
   }
 }
+
+/* Why Study in MS — scenic editorial card (2026-12-04) */
+#why-study-ms.study-static-card{
+  background:#082a48 url("assets/biloxi-lighthouse-hero-20261002.webp") center 45% / cover no-repeat !important;
+  border:1px solid rgba(255,255,255,.16);
+  min-height:600px;
+  align-items:stretch;
+  box-shadow:0 18px 46px rgba(7,31,59,.16);
+}
+#why-study-ms.study-static-card .discover-feature-shade{
+  display:block;
+  z-index:-1;
+  background:linear-gradient(90deg,rgba(4,22,42,.95) 0%,rgba(4,22,42,.84) 46%,rgba(4,22,42,.65) 100%);
+}
+#why-study-ms.study-static-card .discover-feature-content{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:flex-start;
+  padding:50px clamp(28px,5vw,72px);
+  color:#fff;
+}
+#why-study-ms.study-static-card .external-badge{
+  color:#fff;
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.38);
+  backdrop-filter:blur(5px);
+  margin-bottom:18px;
+}
+#why-study-ms.study-static-card h3{
+  color:#fff;
+  max-width:760px;
+  font-size:clamp(2rem,3.3vw,3.1rem);
+  line-height:1.12;
+  margin:0 0 18px;
+}
+#why-study-ms.study-static-card p{
+  color:#f0f4f8 !important;
+  max-width:820px;
+  font-size:1.04rem;
+  line-height:1.75;
+  margin:0;
+}
+#why-study-ms .study-why-points{
+  width:100%;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+  margin-top:34px;
+}
+#why-study-ms.study-static-card .study-why-points div{
+  padding:22px 20px;
+  background:rgba(5,27,49,.70);
+  border:1px solid rgba(255,255,255,.27);
+  border-radius:16px;
+  backdrop-filter:blur(8px);
+  box-shadow:0 8px 24px rgba(0,0,0,.09);
+}
+#why-study-ms.study-static-card .study-why-points strong{
+  color:#f8d98a;
+  font-size:1rem;
+  line-height:1.3;
+  margin-bottom:10px;
+}
+#why-study-ms.study-static-card .study-why-points span{
+  color:#f0f4f8;
+  font-size:.91rem;
+  line-height:1.6;
+}
+@media(max-width:900px){
+  #why-study-ms .study-why-points{grid-template-columns:1fr;gap:12px;margin-top:24px}
+  #why-study-ms.study-static-card{min-height:0;background-position:62% center !important}
+  #why-study-ms.study-static-card .discover-feature-content{padding:34px 26px}
+  #why-study-ms.study-static-card .discover-feature-shade{
+    background:linear-gradient(90deg,rgba(4,22,42,.95),rgba(4,22,42,.78));
+  }
+  #why-study-ms.study-static-card .study-why-points div{padding:17px 18px}
+}
+@media(max-width:480px){
+  #why-study-ms.study-static-card h3{font-size:2rem}
+  #why-study-ms.study-static-card p{font-size:.95rem;line-height:1.65}
+}
