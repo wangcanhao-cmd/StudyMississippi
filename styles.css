@@ -1322,7 +1322,13 @@ button{font:inherit}
 
 /* Why Study in MS — scenic editorial card (2026-12-04) */
 #why-study-ms.study-static-card{
-  background:#082a48 url("assets/biloxi-lighthouse-hero-20261002.webp") center 45% / cover no-repeat !important;
+  background-color:#092944 !important;
+  /* Original CSS artwork: no photography or externally sourced media. */
+  background-image:
+    radial-gradient(ellipse 50% 62% at 88% 20%,rgba(224,183,111,.26) 0%,rgba(224,183,111,0) 75%),
+    repeating-linear-gradient(153deg,transparent 0px,transparent 54px,rgba(255,255,255,.032) 55px,transparent 56px,transparent 110px),
+    linear-gradient(125deg,#061d34 0%,#123d5a 55%,#1b5a70 100%) !important;
+  background-size:cover !important;
   border:1px solid rgba(255,255,255,.16);
   min-height:600px;
   align-items:stretch;
@@ -1331,7 +1337,7 @@ button{font:inherit}
 #why-study-ms.study-static-card .discover-feature-shade{
   display:block;
   z-index:-1;
-  background:linear-gradient(90deg,rgba(4,22,42,.95) 0%,rgba(4,22,42,.84) 46%,rgba(4,22,42,.65) 100%);
+  background:linear-gradient(90deg,rgba(3,21,39,.54) 0%,rgba(3,21,39,.28) 56%,rgba(3,21,39,.10) 100%);
 }
 #why-study-ms.study-static-card .discover-feature-content{
   display:flex;
@@ -1392,7 +1398,7 @@ button{font:inherit}
   #why-study-ms.study-static-card{min-height:0;background-position:62% center !important}
   #why-study-ms.study-static-card .discover-feature-content{padding:34px 26px}
   #why-study-ms.study-static-card .discover-feature-shade{
-    background:linear-gradient(90deg,rgba(4,22,42,.95),rgba(4,22,42,.78));
+    background:linear-gradient(90deg,rgba(3,21,39,.50),rgba(3,21,39,.20));
   }
   #why-study-ms.study-static-card .study-why-points div{padding:17px 18px}
 }
