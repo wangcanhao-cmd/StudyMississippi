@@ -1431,3 +1431,29 @@ button{font:inherit}
   letter-spacing:.04em;
   font-weight:900;
 }
+
+
+/* Official BridgeUSA logo crop from U.S. Department of State source */
+.bridgeusa-official-logo-wrap{
+  position:relative;
+  overflow:hidden;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:14px;
+}
+.bridgeusa-official-logo{
+  position:absolute;
+  width:378px !important;
+  height:auto !important;
+  max-width:none !important;
+  max-height:none !important;
+  left:-76px;
+  top:-126px;
+}
+@media(max-width:700px){
+  .bridgeusa-official-logo{
+    width:378px !important;
+    left:-49px;
+    top:-126px;
+  }
+}
