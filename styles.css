@@ -1407,3 +1407,27 @@ button{font:inherit}
   #why-study-ms.study-static-card h3{font-size:2rem}
   #why-study-ms.study-static-card p{font-size:.95rem;line-height:1.65}
 }
+
+
+/* Partnerships text wordmarks for official resources without external logo assets */
+.partner-wordmark-wrap{
+  border:1px solid var(--line);
+  border-radius:14px;
+  background:#fff;
+}
+.partner-wordmark{
+  display:block;
+  padding:12px 16px;
+  color:var(--navy);
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:1.35rem;
+  font-weight:700;
+  line-height:1.15;
+  text-align:center;
+}
+.partner-wordmark-nafsa{
+  font-family:inherit;
+  font-size:1.7rem;
+  letter-spacing:.04em;
+  font-weight:900;
+}
