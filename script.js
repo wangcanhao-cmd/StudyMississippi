@@ -93,7 +93,7 @@ document.querySelectorAll('.site-footer .footer-brand img').forEach(img => {
   if (directory) directory.id = 'directory';
 
   setClosestId('h2', 'Partners', '.page-section', 'partnerships');
-  setClosestId('h2', 'Vendors', '.vendor-heading', 'vendors');
+  setClosestId('h2', 'Service Provider Partners', '.vendor-heading', 'vendors');
 
   setClosestId('h2', 'MAIE Executive Board', '.page-section', 'executive-board');
   setClosestId('h2', 'News & Events', '.page-section', 'news-events');
@@ -116,7 +116,7 @@ document.querySelectorAll('.site-footer .footer-brand img').forEach(img => {
     ],
     'outreach-partnerships.html': [
       ['Partners', 'partnerships'],
-      ['Vendors', 'vendors']
+      ['Service Provider Partners', 'vendors']
     ],
     'news.html': [
       ['State Meetings', 'state-meetings'],
