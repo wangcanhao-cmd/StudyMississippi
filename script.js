@@ -101,9 +101,7 @@ document.querySelectorAll('.site-footer .footer-brand img').forEach(img => {
   const menus = {
     'about.html': [
       ['Mission', 'mission'],
-      ['MAIE Executive Board', 'executive-board'],
-      ['Former Officers', 'former-officers'],
-      ['International Office Contacts', 'international-office-contacts']
+      ['MAIE Executive Board', 'executive-board']
     ],
     'study-in-mississippi.html': [
       ['Member Institutions Directory', 'directory'],
