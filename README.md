@@ -1,6 +1,6 @@
 # Study Mississippi
 
-Initial concept website for **Study Mississippi**, developed inside the public `OpenAI-Pub` repository.
+Initial concept website for **Study Mississippi**, developed inside the `wangcanhao-cmd / StudyMississippi` repository.
 
 ## Purpose
 
